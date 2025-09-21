@@ -1,0 +1,24 @@
+{
+  "browser_type": "chrome",
+  "save_path": "./output",
+  "exclude_selectors": [
+    ".ad",
+    ".advertisement",
+    ".popup",
+    ".modal",
+    ".sidebar",
+    ".footer",
+    ".header",
+    ".navigation",
+    ".nav",
+    ".menu",
+    ".cookie-notice",
+    ".privacy-policy",
+    ".contact-us",
+    ".social-media",
+    ".share-buttons",
+    ".comments",
+    ".related-posts",
+    ".recommendations"
+  ]
+}

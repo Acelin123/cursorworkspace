@@ -1,0 +1,33 @@
+{
+  "target_url": "https://example.com/target-page",
+  "browser_type": "chrome",
+  "save_path": "./output",
+  "exclude_selectors": [
+    ".ad",
+    ".advertisement",
+    ".popup",
+    ".modal",
+    ".sidebar",
+    ".footer",
+    ".header",
+    ".navigation",
+    ".nav",
+    ".menu",
+    ".cookie-notice",
+    ".privacy-policy",
+    ".contact-us",
+    ".social-media",
+    ".share-buttons",
+    ".comments",
+    ".related-posts",
+    ".recommendations"
+  ]
+}
+
+# 浏览器类型说明：
+# - "chrome": 使用Chrome浏览器
+# - "firefox": 使用Firefox浏览器  
+# - "edge": 使用Edge浏览器
+
+
+

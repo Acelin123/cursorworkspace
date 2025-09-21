@@ -1,0 +1,6 @@
+{
+  "target_url": "https://httpbin.org/html",
+  "browser_type": "chrome",
+  "save_path": "./test_output",
+  "exclude_selectors": []
+}

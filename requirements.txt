@@ -1,0 +1,30 @@
+# 网页内容结构化抓取工具依赖库
+# 安装命令: pip install -r requirements.txt
+
+# 浏览器Cookie读取
+browser-cookie3>=0.19.1
+
+# HTTP请求处理
+requests>=2.31.0
+
+# HTML解析
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# 表格数据处理
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# 图片处理
+Pillow>=10.0.0
+
+# Markdown处理
+markdown>=3.5.0
+
+# 图形界面 (tkinter通常随Python安装，无需额外安装)
+# tkinter - 内置GUI库
+
+# 其他工具库
+urllib3>=2.0.0
+
+
